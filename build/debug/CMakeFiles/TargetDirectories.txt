@@ -1,0 +1,6 @@
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/CMakeFiles/Fall_Detection.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/CMakeFiles/edit_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/CMakeFiles/rebuild_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/Fall Detection/build/debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
